@@ -1,0 +1,20 @@
+<%= form_for @tweet do |f| %>
+  <%= f.label :都道府県 %>
+  <%= f.text_field :adress, :size => 140 %> 
+
+  <%= f.label :最寄り駅 %>
+  <%= f.text_field :station, :size => 140 %> 
+
+  <%= f.label :歩く時間 %>
+  <%= f.text_field :long, :size => 140 %> 
+
+  <%= f.label :おすすめの時間帯 %>
+  <%= f.text_field :time, :size => 140 %> 
+
+  <%= f.label :おすすめのお店 %>
+  <%= f.text_field :shop, :size => 140 %> 
+
+  <%= f.label :人の多さ %>
+  <%= f.text_field :people, :size => 140 %> 
+  <%= f.submit "編集する" %>
+<% end %>

@@ -1,0 +1,65 @@
+<h1>レコメんぽ</h1>
+<h3>新規投稿ページ</h3>
+<%= form_for @tweet do |f| %>
+
+  <div class='form-group'>
+    <%= f.collection_check_boxes(:tag_ids, Tag.all, :id, :name) do |tag| %>
+      <div class='form-check'>
+        <%= tag.label class: 'form-check-label' do %>
+          <%= tag.check_box class: 'form-check-input' %>
+          <%= tag.text %>
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+
+  <div class="field">
+    <%= f.label :adress %>
+    <%= f.text_field :adress, :size => 30 %>
+  </div>
+
+   <div class="field">
+    <%= f.label :station %>
+    <%= f.text_field :station, :size => 30 %>
+  </div>
+
+  <div class="field">
+    <%= f.label :people %>
+    <%= f.select :people, 
+    [["多い", "多い"], 
+     ["普通", "普通"], 
+     ["少ない", "少ない"]], include_blank: "選択して下さい" %>
+  </div>
+
+  <div class="field">
+    <%= f.label :time %>
+    <%= f.select :time, 
+    [["早朝", "早朝"], 
+    ["午前", "午前"],
+    ["昼", "昼"],
+    ["午後", "午後"],
+    ["夕方", "夕方"],
+    ["夜", "夜"], 
+    ["深夜", "深夜"]], include_blank: "選択して下さい" %>
+  </div>
+
+  <div class="field">
+    <%= f.label :long %>
+    <%= f.number_field :long, :size => 10 %>
+  </div>
+
+  <div class="field">
+    <%= f.label :shop %>
+    <%= f.text_area :shop, :size => "30x2" %>
+  </div>
+
+
+  <div class="field">
+    <%= f.label :image %>
+    <%= f.file_field :image %>
+  </div>
+
+  <%= f.submit "投稿する" %>
+<% end %>
+
+<%= link_to "一覧に戻る", tweets_path %>

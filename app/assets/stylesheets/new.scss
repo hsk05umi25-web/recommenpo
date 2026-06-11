@@ -1,0 +1,110 @@
+.new-post-area{
+
+  width:270px;
+
+  margin:auto;
+
+  background-image:url("/assets/map.png");
+
+  background-size:cover;
+
+  padding-bottom:20px;
+
+}
+
+
+/* タイトル */
+
+.new-post-title{
+
+  background:#a8d8c0;
+
+  text-align:center;
+
+  font-size:25px;
+
+  padding:12px;
+
+  margin:0;
+
+}
+
+
+
+/* フォーム */
+
+.new-form{
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  gap:12px;
+
+  padding:30px;
+
+}
+
+
+
+/* 入力欄 */
+
+.new-form input,
+.new-form select,
+.new-form textarea{
+
+
+  width:190px;
+
+  height:28px;
+
+  background:white;
+
+  border:none;
+
+  text-align:center;
+
+  font-size:13px;
+
+
+}
+
+
+/* textarea */
+
+.new-form textarea{
+
+ height:50px;
+
+ resize:none;
+
+}
+
+
+
+/* ファイル */
+
+.new-form input[type="file"]{
+
+ background:white;
+
+ height:30px;
+
+}
+
+
+/* 投稿ボタン */
+
+.new-form input[type="submit"]{
+
+ margin-top:10px;
+
+ background:white;
+
+ border:1px solid #aaa;
+
+ height:35px;
+
+}
